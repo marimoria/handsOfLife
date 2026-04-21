@@ -20,7 +20,7 @@ There is no button to press and no menu to navigate. Your body is the only inter
 
 Built by **Maria Amanda Devina**.
 
-Heavily inspired by @the.poet.engineer at Instagram.
+Heavily inspired by [@the.poet.engineer](https://www.instagram.com/the.poet.engineer/) at Instagram.
 
 Dependencies:
 
